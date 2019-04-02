@@ -30,5 +30,5 @@ deleteall 'table','key'
   
 import tensorflow as tf  
 sess = tf.InteractiveSession()  
-w1 = tf.Variable(tf.random_normal([2,3],mean=1.0,stddev=1.0))
+w1 = tf.Variable(tf.random_normal([2,3],mean=1.0,stddev=1.0))  
 matx_cons = tf.constant([[0.7,0.9]])
