@@ -27,7 +27,7 @@ deleteall 'table','key'
   
 spark-shell --master local[1]   
 val rdd  = sc.textFile("/FileStore/tables/wordcount.txt")   
-val wordcounter = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey((valA,valB) => valA + valB)
+val wordcounter = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey((valueA, valueB) => valueA + valueB)
  
 import tensorflow as tf  
 sess = tf.InteractiveSession()  
